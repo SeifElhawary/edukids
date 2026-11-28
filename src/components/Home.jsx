@@ -5,6 +5,7 @@ import { IoArrowUp } from "react-icons/io5";
 import { useState } from "react";
 import Courses from "./Courses";
 import Category from "./Category";
+import PopCourses from "./PopCourses";
 function Home() {
   const handelScroll = ()=>{
     window.scrollTo({top:'0' , behavior:'smooth'})
@@ -16,7 +17,7 @@ function Home() {
     <Classes/>
     <Courses/>
     <Category/>
-
+    <PopCourses/>
 
 
 

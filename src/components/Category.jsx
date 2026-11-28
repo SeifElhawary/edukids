@@ -17,7 +17,7 @@ function Category() {
     { name: "Languages", img: El1, bg: "bg-indigo-600" },
   ];
   return (
-    <section className="h-screen overflow-hidden">
+    <section className="h-auto overflow-hidden mb-20!">
       <div className="flex flex-col items-center justify-center mt-20! gap-5 w-[95%] lg:w-[90%] mx-auto!">
         <span className="flex items-center gap-1.5 text-purple-600 font-bold">
           <img src={El} />

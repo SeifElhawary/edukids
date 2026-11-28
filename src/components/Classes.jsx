@@ -1,4 +1,3 @@
-
 import El from "../assets/title-img.svg";
 import { programs } from "./ProgramesDATA";
 function Classes() {

@@ -1,20 +1,19 @@
-import course1 from "@assets/course-image-01.jpg";
-import course2 from "@assets/course-image-02.jpg";
-import course3 from "@assets/course-image-03.jpg";
-import course4 from "@assets/course-image-04.jpg";
-import course5 from "@assets/course-image-05.jpg";
-import course6 from "@assets/course-image-06.jpg";
-import course7 from "@assets/course-image-07.jpg";
-import course8 from "@assets/course-image-08.jpg";
-
-import author1 from "@assets/author-01.png";
-import author2 from "@assets/author-02.png";
-import author3 from "@assets/author-03.png";
-import author4 from "@assets/author-04.png";
-import author5 from "@assets/author-02.png";
-import author6 from "@assets/author-03.png";
-import author7 from "@assets/author-02.png";
-import author8 from "@assets/author-03.png";
+import course1 from "../assets/course-image-01.jpg";
+import course2 from "../assets/course-image-02.jpg";
+import course3 from "../assets/course-image-03.jpg";
+import course4 from "../assets/course-image-04.jpg";
+import course5 from "../assets/course-image-05.jpg";
+import course6 from "../assets/course-image-06.jpg";
+import course7 from "../assets/course-image-07.jpg";
+import course8 from "../assets/course-image-08.jpg";
+import author1 from "../assets/author-01.png";
+import author2 from "../assets/author-02.png";
+import author3 from "../assets/author-03.png";
+import author4 from "../assets/author-04.png";
+import author5 from "../assets/author-02.png";
+import author6 from "../assets/author-03.png";
+import author7 from "../assets/author-02.png";
+import author8 from "../assets/author-03.png";
 
 export const courses = [
   {
