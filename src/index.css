@@ -1,0 +1,136 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import "tailwindcss";
+
+
+
+* {
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Brand palette */
+  --color-primary: #ffd335;
+  --color-primary-2: #7763e5;
+  --color-primary-3: #ff6d1c;
+  --color-primary-4: #b54cca;
+  --color-primary-5: #09a24f;
+  --color-primary-6: #c29663;
+  --color-primary-7: #ff4e41;
+  --color-primary-8: #20ad96;
+  --color-primary-9: #a89222;
+  --color-primary-10: #36348e;
+
+  /* Neutrals & semantic */
+  --color-secondary: #1f1f25;
+  --color-body: #737477;
+  --color-body-bg: #f9f8ff;
+  --color-bg: #ffd9ef;
+  --color-heading: #262626;
+  --color-white: #ffffff;
+
+  /* Social */
+  --color-facebook: #3b5997;
+  --color-twitter: #1ba1f2;
+  --color-youtube: #ed4141;
+  --color-linkedin: #0077b5;
+  --color-instagram: #c231a1;
+
+  /* Typography */
+  --font-display: "Nunito", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+
+  /* Borders */
+  --border-card: 2px 2px 5px 2px solid #262626;
+}
+h1,h2,h3,h4,h5,h6{
+  font-family: var(--font-display);
+}
+
+.border-card {
+border: 2px  solid #262626;
+}
+@theme {
+  --color-primary: var(--color-primary);
+  --color-primary-2: var(--color-primary-2);
+  --color-primary-3: var(--color-primary-3);
+  --color-primary-4: var(--color-primary-4);
+  --color-primary-5: var(--color-primary-5);
+  --color-primary-6: var(--color-primary-6);
+  --color-primary-7: var(--color-primary-7);
+  --color-primary-8: var(--color-primary-8);
+  --color-primary-9: var(--color-primary-9);
+  --color-primary-10: var(--color-primary-10);
+  --color-secondary: var(--color-secondary);
+  --color-body: var(--color-body);
+  --color-body-bg: var(--color-body-bg);
+  --color-surface: var(--color-bg);
+  --color-heading: var(--color-heading);
+  --color-white: var(--color-white);
+  --color-facebook: var(--color-facebook);
+  --color-twitter: var(--color-twitter);
+  --color-youtube: var(--color-youtube);
+  --color-linkedin: var(--color-linkedin);
+  --color-instagram: var(--color-instagram);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes drift {
+  0%, 100% { transform: translateX(0px); }
+  50% { transform: translateX(12px); }
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulseScale {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-8px) scale(1.03); }
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+
+@utility animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+@utility animate-drift {
+  animation: drift 5s ease-in-out infinite;
+}
+
+@utility animate-spin-slow {
+  animation: spinSlow 14s linear infinite;
+}
+
+@utility animate-pulse-scale {
+  animation: pulseScale 3.5s ease-in-out infinite;
+}
+
+@utility animate-bob {
+  animation: bob 3s ease-in-out infinite;
+}
+
+@utility animate-sway {
+  animation: sway 4.5s ease-in-out infinite;
+}
