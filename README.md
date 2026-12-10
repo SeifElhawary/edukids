@@ -1,14 +1,17 @@
-# Educational Platform (React + Tailwind CSS)
+# Educational Platform
 
-A responsive web application built with **React**, **React Router**, **React Icons**, and **Tailwind CSS**, featuring team profiles, interactive course listings with full syllabi, and upcoming events with slot tracking.
+A responsive educational web application built with **React**, **React Router**, **React Icons**, and **Tailwind CSS**.
 
-## Features
+## Overview
 
-- **Team Section (`/team`):** Responsive grid of team cards with social media links and smooth hover animations.
-- **Courses Catalog (`/courses`):** Course cards displaying level badges, pricing, age group, duration, instructor info, ratings, and links to each course page.
-- **Course Details (`/courses/:id`):** Detailed view including course overview, full description, expandable curriculum modules/lessons, and course metadata.
-- **Events Page (`/event`):** Cards showing event dates, times, locations, occupancy percentages, and progress bars linking to each event.
-- **Event Details (`/event/:id`):** Full event information, slot breakdown (total, booked, available), and interactive slot reservation.
+The platform brings together educational content, instructors/team members, courses, and events in a structured, responsive layout with dedicated detail pages for individual items.
+
+## Sections & Pages
+
+- **Home & About:** Landing and overview sections introducing the platform.
+- **Team & Instructors:** Team profiles and instructor showcases with social links.
+- **Courses & Course Details:** Course listings with dynamic detail views, descriptions, metadata, and curriculum sections.
+- **Events & Event Details:** Upcoming events schedule with dynamic event detail views and slot information.
 
 ## Tech Stack
 
